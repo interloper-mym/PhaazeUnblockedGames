@@ -176,14 +176,14 @@
   },
   {
     "name": "Cloudmoon",
-    "image": "photos/cloudmoon.png",
+    "image": "",
     "path": "tools-pr0xys-etc/Cloudmoon.html",
     "new": true,
     "category": "proxy/tool"
   },
   {
     "name": "Data URL Generator",
-    "image": "photos/dataurl.png",
+    "image": "",
     "path": "tools-pr0xys-etc/Data URL Generator.htm",
     "new": true,
     "category": "proxy/tool"
@@ -197,14 +197,14 @@
   },
   {
     "name": "GUST",
-    "image": "photos/gust.png",
+    "image": "",
     "path": "tools-pr0xys-etc/GUST-Patched.html",
     "new": true,
     "category": "proxy/tool"
   },
   {
     "name": "Gemma AI",
-    "image": "photos/gemma.png",
+    "image": "",
     "path": "tools-pr0xys-etc/Gemma ai.html",
     "new": true,
     "category": "proxy/tool"
@@ -225,40 +225,40 @@
   },
   {
     "name": "GN Math",
-    "image": "photos/gn.png",
+    "image": "",
     "path": "tools-pr0xys-etc/gn.html",
     "new": true,
     "category": "proxy/tool"
   },
   {
     "name": "Guava",
-    "image": "photos/guava.png",
+    "image": "",
     "path": "tools-pr0xys-etc/guava.html",
     "new": true,
     "category": "proxy/tool"
   },
   {
     "name": "Sandstone",
-    "image": "photos/sandstone.png",
+    "image": "",
     "path": "tools-pr0xys-etc/sandstone.html",
     "new": true,
     "category": "proxy/tool"
   },
   {
     "name": "Storm",
-    "image": "photos/storm.png",
+    "image": "",
     "path": "tools-pr0xys-etc/storm.html",
     "new": true,
     "category": "proxy/tool"
   },
   {
     "name": "Zaka",
-    "image": "photos/zaka.png",
+    "image": "",
     "path": "tools-pr0xys-etc/zaka.html",
     "new": true,
     "category": "proxy/tool"
-  }, 
-    {
+  },
+  {
     "name": "MeatBoy",
     "image": "photos/meatboy.jpg",
     "path": "games/meatboy.html",
@@ -271,5 +271,26 @@
     "path": "games/wipeout64.html",
     "new": true,
     "category": "retro"
+  },
+  {
+    "name": "ProxyFox",
+    "image": "photos/proxyfox.jpg",
+    "path": "tools-pr0xys-etc/proxyfox.html",
+    "new": true,
+    "category": "proxy/tool"
+  },
+  {
+    "name": "Cherri",
+    "image": "",
+    "path": "tools-pr0xys-etc/cherri.html",
+    "new": true,
+    "category": "proxy/tool"
+  },
+  {
+    "name": "VertX",
+    "image": "",
+    "path": "tools-pr0xys-etc/vertx-v1.5.1.html",
+    "new": true,
+    "category": "proxy/tool"
   }
 ]
