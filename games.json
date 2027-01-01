@@ -1,12 +1,5 @@
 [
   {
-    "name": "Hexic HD",
-    "image": "photos/hexic.png",
-    "path": "games/hexic.html",
-    "new": true,
-    "category": "game"
-  },
-  {
     "name": "Klonoa Empire of Dreams",
     "image": "photos/klona.jpg",
     "path": "games/Klonoa_Empire_of_Dreams.html",
@@ -278,6 +271,13 @@
     "path": "games/Wipeout64.html",
     "new": true,
     "category": "retro"
+  },
+  {
+    "name": "Hexic HD",
+    "image": "photos/hexic.png",
+    "path": "games/hexic.html",
+    "new": true,
+    "category": "game"
   },
   {
     "name": "ProxyFox",
