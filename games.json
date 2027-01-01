@@ -1,5 +1,12 @@
 [
   {
+    "name": "Hexic HD",
+    "image": "photos/hexic.png",
+    "path": "games/hexic.html",
+    "new": true,
+    "category": "game"
+  },
+  {
     "name": "Klonoa Empire of Dreams",
     "image": "photos/klona.jpg",
     "path": "games/Klonoa_Empire_of_Dreams.html",
@@ -261,14 +268,14 @@
   {
     "name": "MeatBoy",
     "image": "photos/meatboy.jpg",
-    "path": "games/meatboy.html",
+    "path": "games/Meatboy.html",
     "new": true,
     "category": "game"
   },
   {
     "name": "Wipeout 64",
     "image": "photos/wipeout64.jpg",
-    "path": "games/wipeout64.html",
+    "path": "games/Wipeout64.html",
     "new": true,
     "category": "retro"
   },
