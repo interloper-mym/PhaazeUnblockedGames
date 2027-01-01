@@ -74,3 +74,4 @@ The site updates a minute or two after you save.
 - Started from the Native games site template by Parcoil Network.
 - Games belong to the people who made them.
 - Hexic HD has its own repo: [Hexic-hd-web](https://github.com/interloper-mym/Hexic-hd-web).
+- I used AI to make the readme and scrape photos and my games for the `games.json`.
