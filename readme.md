@@ -14,7 +14,7 @@ i used ai to make the readme and scrape photos and my games for the games.json
   Made by: Mym.<br><br>
   <b><a href="https://interloper-mym.github.io/PhaazeUnblockedGames/">▶ Play now</a></b>
   &nbsp;·&nbsp;
-  <a href="https://discord.gg/bR3SmKR4U">Discord</a>
+  <a href="https://discord.gg/gnndNWXZtC">Discord</a>
 </p>
 
 <p align="center">
