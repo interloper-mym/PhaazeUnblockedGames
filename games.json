@@ -231,13 +231,6 @@
     "category": "proxy/tool"
   },
   {
-    "name": "Guava",
-    "image": "photos/guava.png",
-    "path": "tools-pr0xys-etc/guava.html",
-    "new": true,
-    "category": "proxy/tool"
-  },
-  {
     "name": "Sandstone",
     "image": "photos/sandstone.png",
     "path": "tools-pr0xys-etc/sandstone.html",
