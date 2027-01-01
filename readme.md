@@ -11,7 +11,7 @@ i used ai to make the readme and scrape photos and my games for the games.json
 <h1 align="center">Phaaze Games</h1>
 
 <p align="center">
-  A big pile of browser games on one page. No installs, just click and play.<br><br>
+  Made by: Mym.<br><br>
   <b><a href="https://interloper-mym.github.io/PhaazeUnblockedGames/">▶ Play now</a></b>
   &nbsp;·&nbsp;
   <a href="https://discord.gg/gnndNWXZtC">Discord</a>
