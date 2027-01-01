@@ -24,8 +24,8 @@ i used ai to make the readme and scrape photos and my games for the games.json
 
 ## What's on here
 
-- **Games:** Hexic HD, Hollow Knight, Half Life, Cookie Clicker, ClusterTruck, Geometry Dash Web, MeatBoy, Super Monkey Ball 1 & 2 and more
-- **Retro:** Klonoa Empire of Dreams, Wipeout 64
+- **Games:** Hollow Knight, Half Life, Cookie Clicker, ClusterTruck, Geometry Dash Web, MeatBoy, Super Monkey Ball 1 & 2 and more
+- **Retro:** Hexic HD, Klonoa Empire of Dreams, Wipeout 64
 - **Tools:** EmulatorJS, Ruffle Player, Data URL Generator and more
 
 The full list is in [`games.json`](games.json).

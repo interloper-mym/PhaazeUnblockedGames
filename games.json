@@ -171,119 +171,119 @@
     "name": "Blobwifi",
     "image": "photos/blobwifi.png",
     "path": "tools-pr0xys-etc/Blobwifi - JSitor.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Cloudmoon",
     "image": "photos/cloudmoon.png?v=2",
     "path": "tools-pr0xys-etc/Cloudmoon.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Data URL Generator",
     "image": "photos/dataurl.png",
     "path": "tools-pr0xys-etc/Data URL Generator.htm",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "ExtHang3r",
     "image": "photos/exthang3r.png",
     "path": "tools-pr0xys-etc/ExtHang3r.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "GUST",
     "image": "photos/gust.png",
     "path": "tools-pr0xys-etc/GUST-Patched.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Gemma AI",
     "image": "photos/gemma.png",
     "path": "tools-pr0xys-etc/Gemma ai.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Hapara Bypass",
     "image": "photos/hapara.png",
     "path": "tools-pr0xys-etc/HaparaBypass-Iframe.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Catclass",
     "image": "photos/catclass.png",
     "path": "tools-pr0xys-etc/catclass.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "GN Math",
     "image": "photos/gnmath.png",
     "path": "tools-pr0xys-etc/gn.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Sandstone",
     "image": "photos/sandstone.png",
     "path": "tools-pr0xys-etc/sandstone.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Storm",
     "image": "photos/storm.png",
     "path": "tools-pr0xys-etc/storm.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Zaka",
     "image": "photos/zaka.png",
     "path": "tools-pr0xys-etc/zaka.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "MeatBoy",
     "image": "photos/meatboy.jpg",
     "path": "games/Meatboy.html",
-    "new": true,
+    "new": false,
     "category": "game"
   },
   {
     "name": "Wipeout 64",
     "image": "photos/wipeout64.jpg",
     "path": "games/Wipeout64.html",
-    "new": true,
+    "new": false,
     "category": "retro"
   },
   {
     "name": "ProxyFox",
     "image": "photos/proxyfox.jpg",
     "path": "tools-pr0xys-etc/proxyfox.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "Cherri",
     "image": "photos/cherri.png",
     "path": "tools-pr0xys-etc/cherri.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
     "name": "VertX",
     "image": "photos/vertx.png?v=2",
     "path": "tools-pr0xys-etc/vertx-v1.5.1.html",
-    "new": true,
+    "new": false,
     "category": "proxy/tool"
   },
   {
@@ -291,6 +291,6 @@
     "image": "photos/hexic.png",
     "path": "games/hexic.html",
     "new": true,
-    "category": "game"
+    "category": "retro"
   }
 ]
