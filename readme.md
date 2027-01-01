@@ -1,3 +1,13 @@
+<h2 align=center> NO ONE CARES! THIS MINE NOW! </h2>
+
+i copyed this so i could use my html files but there was no templates so i made/stole this one! copy if you want.
+
+[![](https://data.jsdelivr.com/v1/package/gh/interloper-mym/PhaazeUnblockedGames/badge)](https://www.jsdelivr.com/package/gh/interloper-mym/PhaazeUnblockedGames)
+
+i used ai to make the readme and scrape photos and my games for the games.json
+
+---
+
 <h1 align="center">Phaaze Games</h1>
 
 <p align="center">
@@ -74,4 +84,3 @@ The site updates a minute or two after you save.
 - Started from the Native games site template by Parcoil Network.
 - Games belong to the people who made them.
 - Hexic HD has its own repo: [Hexic-hd-web](https://github.com/interloper-mym/Hexic-hd-web).
-- I used AI to make the readme and scrape photos and my games for the `games.json`.
