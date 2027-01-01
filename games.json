@@ -176,7 +176,7 @@
   },
   {
     "name": "Cloudmoon",
-    "image": "photos/cloudmoon.png",
+    "image": "photos/cloudmoon.png?v=2",
     "path": "tools-pr0xys-etc/Cloudmoon.html",
     "new": true,
     "category": "proxy/tool"
@@ -281,7 +281,7 @@
   },
   {
     "name": "VertX",
-    "image": "photos/vertx.png",
+    "image": "photos/vertx.png?v=2",
     "path": "tools-pr0xys-etc/vertx-v1.5.1.html",
     "new": true,
     "category": "proxy/tool"
