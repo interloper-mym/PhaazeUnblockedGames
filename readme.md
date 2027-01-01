@@ -1,70 +1,76 @@
-<h2 align=center> NO ONE CARES! THIS MINE NOW!
-i copyed this so i could use my html files but there was no templates so i made/stole this one! copy if you want.
+<h1 align="center">Phaaze Games</h1>
 
-[![](https://data.jsdelivr.com/v1/package/gh/interloper-mym/PhaazeUnblockedGames/badge)](https://www.jsdelivr.com/package/gh/interloper-mym/PhaazeUnblockedGames)
+<p align="center">
+  A big pile of browser games on one page. No installs, just click and play.<br><br>
+  <b><a href="https://interloper-mym.github.io/PhaazeUnblockedGames/">▶ Play now</a></b>
+  &nbsp;·&nbsp;
+  <a href="https://discord.gg/gnndNWXZtC">Discord</a>
+</p>
 
-i used ai to make the readme and scrape photos and my games for the games.json
-<h2 align=center> Native. Unblocked games site template </h1>
+<p align="center">
+  <a href="https://interloper-mym.github.io/PhaazeUnblockedGames/"><img src="photos/hexic.png" width="360" alt="Hexic HD title screen"></a><br>
+  <i>Newest game: Hexic HD</i>
+</p>
 
-### Introduction:
+## What's on here
 
-This repository provides a simple template for creating unblocked games sites. The template includes basic HTML, CSS, and JavaScript files that you can customize according to your preferences.
+- **Games:** Hexic HD, Hollow Knight, Half Life, Cookie Clicker, ClusterTruck, Geometry Dash Web, MeatBoy, Super Monkey Ball 1 & 2 and more
+- **Retro:** Klonoa Empire of Dreams, Wipeout 64
+- **Tools:** EmulatorJS, Ruffle Player, Data URL Generator and more
 
-### Getting Started:
+The full list is in [`games.json`](games.json).
 
-To get started, follow these steps:
+## Using the site
 
-1. **Fork the Repository:**
-   Fork this repository by clicking on the "Fork" button in the top-right corner of this page. This will create a copy of the repository in your GitHub account.
+- Press `/` to jump to the search box.
+- Use the buttons at the top to show one category.
+- An open game has buttons for fullscreen, a new tab and download.
+- Some games load their files from other sites, so a downloaded copy may still need internet.
 
-2. **Set Up GitHub Pages:**
-   After forking the repository, go to the "Settings" tab of your forked repository. Scroll down to the "GitHub Pages" section and select the branch you want to use for GitHub Pages (typically, you would choose the "main" branch). GitHub Pages will now host your site.
+## Adding a game
 
-3. **Edit `main.js`:**
-   Open `main.js` located in `config/main.js` with a text editor. In this file, you can change the `sitename` variable to your desired name. This variable controls both the tab title and the text displayed on the page. For example:
+1. Put the game's `.html` file in `games/`.
+2. Put a picture in `photos/`. 4:3 looks best, like 600 x 450.
+3. Add an entry at the **end** of `games.json`, so the newest game is at the bottom:
 
-   ```javascript
-   var sitename = "Your Site Name";
-   ```
+```json
+{
+  "name": "My Game",
+  "image": "photos/mygame.png",
+  "path": "games/mygame.html",
+  "new": true,
+  "category": "game"
+}
+```
 
-   Changing this variable will update the title of the tab and certain text elements on the page accordingly.
+- Put a comma after the entry before it, but not after the last one.
+- Capital letters count. `meatboy.html` and `Meatboy.html` are different files.
+- `"new": true` shows the NEW badge. Take it out when the game isn't new anymore.
+- The categories are `game`, `retro` and `proxy/tool`. A new name makes a new button.
 
-4. **Customize CSS:**
-   Open `main.css` located in `config/main.css`. Here, you can customize the site's appearance by changing variables such as background color, text color, and accent color:
+The site updates a minute or two after you save.
 
-   ```css
-   :root {
-     --background-color: #41444e; /* Change this to your preferred background color */
-     --text-color: white; /* Change this to your preferred text color */
-     --accent-color: #404040; /* Change this to your preferred accent color */
-   }
-   ```
+## Making your own copy
 
-5. **Custom JavaScript and CSS:**
-   If you want to add custom JavaScript or CSS, you can use `custom.js` and `custom.css` located in the `config` directory. Simply add your custom code to these files.
+1. Fork this repo.
+2. In `index.html`, change `GITHUB_USER` and `GITHUB_REPO` to yours. If you skip this, your copy keeps loading this site's games.
+3. Change `SITE_NAME` and `SITE_TAGLINE` in the same file.
+4. Go to **Settings > Pages** and publish from the `main` branch.
 
-6. **Save Changes:**
-   Save all your changes.
+## What's in the repo
 
-7. **Deploy Your Site:**
-   Your site is now live on GitHub Pages! You can access it at `https://<your-github-username>.github.io/<repository-name>`.
+| Path | What it is |
+| --- | --- |
+| `index.html` | The whole site |
+| `games.json` | The list of games and tools |
+| `games/` | Game pages |
+| `tools-pr0xys-etc/` | Tool pages |
+| `photos/` | Card pictures |
+| `assets/` | Extra sounds and images |
 
-### Usage:
+## Credits
 
-After customizing the template according to your preferences, your unblocked games site is ready for use. Users can navigate through the site, play games, and enjoy the content.
-
-### Contributing:
-
-If you have any suggestions for improvements or would like to contribute to this template, feel free to submit a pull request or open an issue.
-
-### License:
-
-This project is licensed under the [MIT License](LICENSE).
-
-### Disclaimer:
-
-do not remove the "a site by parcoil network" text at the bottom of the site, as doing so violates our Terms of Service.
-
----
-
-Feel free to modify this README according to your specific requirements. If you have any further questions or need assistance, don't hesitate to reach out. Happy coding!
+- Made by **mym** ([interloper-mym](https://github.com/interloper-mym)), with **enderstorm** and **cash**. Everyone else is under **Credits** on the site.
+- Started from the Native games site template by Parcoil Network.
+- Games belong to the people who made them.
+- Hexic HD has its own repo: [Hexic-hd-web](https://github.com/interloper-mym/Hexic-hd-web).
