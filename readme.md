@@ -3,6 +3,7 @@ i copyed this so i could use my html files but there was no templates so i made/
 
 [![](https://data.jsdelivr.com/v1/package/gh/interloper-mym/PhaazeUnblockedGames/badge)](https://www.jsdelivr.com/package/gh/interloper-mym/PhaazeUnblockedGames)
 
+i used ai to make the readme and scrape photos and my games for the games.json
 <h2 align=center> Native. Unblocked games site template </h1>
 
 ### Introduction:
